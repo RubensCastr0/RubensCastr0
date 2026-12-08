@@ -1,76 +1,42 @@
 <p align="center">
-  <img src="./assets/banner.svg?v=2" width="100%" alt="Rubens Castro — Software, Data and Cloud" />
+  <img src="./assets/header.svg" width="100%" alt="Rubens Castro — Full-Stack Engineering • Data Systems • Cloud Infrastructure" />
 </p>
 
-## About
+IT Technician & Computer Science / Data Analysis student building end-to-end web applications, resilient APIs, and cloud-backed data solutions.
 
-IT technician and student of Programming, Data Analysis and Computing. I build full-stack web applications, scalable APIs and cloud-based solutions — combining a solid foundation in infrastructure and systems with data-driven analysis.
+![Email](https://img.shields.io/badge/Email-Rubens.castro.dev%40gmail.com-0EA5E9?style=flat-square&logo=gmail&logoColor=white) ![Status](https://img.shields.io/badge/Status-Open%20to%20Opportunities-10B981?style=flat-square) <!-- ![LinkedIn](https://img.shields.io/badge/LinkedIn-Rubens_Castro-0A66C2?style=flat-square&logo=linkedin&logoColor=white) -->
 
-- **Full-Stack Development** — Modern web applications, responsive interfaces and robust APIs with Laravel, React and Inertia.js.
-- **Data & Infrastructure** — Relational database modeling, data analysis and systems and networking fundamentals.
-- **Cloud & Edge** — Deployment, hosting, security and performance on AWS and Cloudflare.
+---
 
-## Tech Stack
+### Core Capabilities
 
-### Backend & Full-Stack
+| Pillar | Focus |
+| :--- | :--- |
+| **Full-Stack Web Engineering** | End-to-end applications using Laravel, Java, React, Inertia.js, and TypeScript. |
+| **Data & Persistence** | Relational database design, analytical queries, and backend storage with MySQL, PostgreSQL, Supabase, and Python. |
+| **Systems, Networking & Cloud** | Solid IT infrastructure background applied to deployment, security, and edge performance on AWS, Cloudflare, and Linux. |
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Inertia.js](https://img.shields.io/badge/Inertia.js-9553E9?style=flat-square&logo=inertia&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+---
 
-### Frontend & UI
+### Tech Stack
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
+| Layer | Technologies |
+| :--- | :--- |
+| **Backend & Core** | ![PHP](https://skillicons.dev/icons?i=php) ![Laravel](https://skillicons.dev/icons?i=laravel) ![Java](https://skillicons.dev/icons?i=java) ![Node.js](https://skillicons.dev/icons?i=nodejs) ![Python](https://skillicons.dev/icons?i=python) |
+| **Frontend & UI** | ![TypeScript](https://skillicons.dev/icons?i=ts) ![JavaScript](https://skillicons.dev/icons?i=js) ![React](https://skillicons.dev/icons?i=react) ![Tailwind](https://skillicons.dev/icons?i=tailwind) ![Bootstrap](https://skillicons.dev/icons?i=bootstrap) ![HTML](https://skillicons.dev/icons?i=html) ![CSS](https://skillicons.dev/icons?i=css) `Inertia.js` |
+| **Databases & BaaS** | ![MySQL](https://skillicons.dev/icons?i=mysql) ![PostgreSQL](https://skillicons.dev/icons?i=postgres) ![Supabase](https://skillicons.dev/icons?i=supabase) |
+| **Cloud, OS & DevOps** | ![AWS](https://skillicons.dev/icons?i=aws) ![Cloudflare](https://skillicons.dev/icons?i=cloudflare) ![Linux](https://skillicons.dev/icons?i=linux) ![Git](https://skillicons.dev/icons?i=git) ![GitHub](https://skillicons.dev/icons?i=github) ![Docker](https://skillicons.dev/icons?i=docker) |
 
-### Databases & Data Analysis
+---
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) <!-- optional: remove this line if you don't use PostgreSQL -->
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=flat-square)
+### Selected & Active Engineering Work
 
-### Cloud, Infra & Tools
+| Project | Architecture & Focus | Stack |
+| :--- | :--- | :--- |
+| **`ryva-app`** | Offline-first installable music player focused on client-side caching, media state management, and responsive UI. *(Active Development)* | `JavaScript, PWA, HTML5, CSS3` |
+| **`Noctra-Team`** | Collaborative engineering workspace and multi-module web architecture under active development. *(Private / In Progress)* | `Laravel, React, TypeScript, MySQL` |
+| **Cloud & Data Pipelines** | Infrastructure automation, edge routing experiments, and relational data modeling projects. *(Ongoing)* | `AWS, Cloudflare, Python, SQL` |
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) <!-- optional: remove this line if you don't use Docker -->
+---
 
-## Projects
-
-| Project | Description | Stack | Status |
-| :--- | :--- | :--- | :--- |
-| **ryva-app** | Private music player, installable and ready for offline use. | JavaScript · HTML5 · CSS3 | `In development` |
-| **Noctra-Team** | Collaborative project in progress. | Being defined | `In progress` |
-| **Private repositories** | New full-stack systems and data pipelines being prepared for release. | — | `Coming soon` |
-
-<sub>Repositories are private while the projects are being prepared for publication.</sub>
-
-## Contact
-
-<p align="center">
-  <a href="mailto:Rubens.castro.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Rubens.castro.dev%40gmail.com-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Rubens Castro" />
-  </a>
-</p>
-
-<p align="center">Open to opportunities, collaborations and technical conversations.</p>
-
-<!-- LinkedIn: uncomment the block below once the profile is ready.
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-PROFILE/">
-    <img src="https://img.shields.io/badge/LinkedIn-Rubens_Castro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
-
--->
+Based in Brazil • Available for remote opportunities and technical collaborations — Rubens.castro.dev@gmail.com
