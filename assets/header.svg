@@ -4,9 +4,9 @@
   <desc id="header-desc">Minimalist technical blueprint header with subtle dot grid, structural line, and left-aligned typography.</desc>
 
   <defs>
-    <!-- Subtle dot grid pattern for technical blueprint feel -->
+    <!-- Subtle dot grid pattern -->
     <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#8b949e" opacity="0.18"/>
+      <circle cx="2" cy="2" r="1" fill="#8b949e" fill-opacity="0.18"/>
     </pattern>
 
     <!-- Gradient mask: fade grid from left to right -->
@@ -19,7 +19,7 @@
       <stop offset="1" stop-color="white" stop-opacity="0"/>
     </linearGradient>
 
-    <!-- Structural line gradient (blue accent fading at edges) -->
+    <!-- Structural line gradient -->
     <linearGradient id="struct-line" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#38bdf8" stop-opacity="0.3"/>
       <stop offset="0.1" stop-color="#38bdf8" stop-opacity="0.9"/>
@@ -28,27 +28,27 @@
     </linearGradient>
   </defs>
 
-  <!-- Transparent background (adapts to GitHub light/dark mode) -->
+  <!-- Transparent background -->
   <rect width="1200" height="160" fill="none"/>
 
-  <!-- Subtle dot grid in top-left corner (technical blueprint aesthetic) -->
+  <!-- Subtle dot grid in top-left corner -->
   <rect x="0" y="0" width="400" height="160" fill="url(#dot-grid)" mask="url(#grid-mask)" opacity="0.7"/>
 
   <!-- Structural horizontal line -->
   <line x1="40" y1="52" x2="1160" y2="52" stroke="url(#struct-line)" stroke-width="1.5" stroke-linecap="round"/>
 
-  <!-- Title: GitHub palette blue #38bdf8 works in both light/dark modes -->
+  <!-- Title -->
   <text x="40" y="42" text-anchor="start"
-        font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif"
+        font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif"
         font-weight="700" font-size="36" letter-spacing="-0.5px"
         fill="#38bdf8">Rubens Castro</text>
 
-  <!-- Subtitle: monospace, technical comment style, slate gray #8b949e -->
+  <!-- Subtitle -->
   <text x="40" y="78" text-anchor="start"
-        font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', 'Monaco', 'Consolas', monospace"
+        font-family="JetBrains Mono, Fira Code, SF Mono, Monaco, Consolas, monospace"
         font-weight="400" font-size="14" letter-spacing="0.3px"
-        fill="#8b949e">// Full-Stack Engineering &bull; Data Systems &bull; Cloud Infrastructure</text>
+        fill="#8b949e">// Full-Stack Engineering • Data Systems • Cloud Infrastructure</text>
 
-  <!-- Secondary subtle accent line (dashed, blue) -->
+  <!-- Secondary subtle accent line -->
   <line x1="40" y1="108" x2="320" y2="108" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.35" stroke-linecap="round" stroke-dasharray="4,4"/>
 </svg>
