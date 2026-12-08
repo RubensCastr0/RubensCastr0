@@ -8,7 +8,7 @@ Documento de apoio ao README do perfil. Use este arquivo para organizar o que es
 
 - **O que resolve:** player de música privado, instalável no dispositivo e funcional offline.
 - **Stack:** JavaScript, HTML5, CSS3.
-- **Status:** em desenvolvimento ativo, com código público.
+- **Status:** em desenvolvimento ativo, em repositório privado no momento.
 - **Próximos passos:** detalhar arquitetura e funcionalidades no README do repositório, adicionar capturas de tela e documentar o deploy.
 
 ### Noctra-Team

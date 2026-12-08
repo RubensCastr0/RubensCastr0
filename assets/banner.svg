@@ -1,20 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="banner-title banner-desc">
-  <title id="banner-title">Rubens Castro — Software, Dados e Cloud</title>
-  <desc id="banner-desc">Banner do perfil de Rubens Castro com fundo em gradiente azul-marinho e detalhes tecnológicos em azul ciano.</desc>
+  <title id="banner-title">Rubens Castro — Software, Data and Cloud</title>
+  <desc id="banner-desc">Animated profile banner with a dark navy gradient, cyan tech details and a subtle moving light sweep.</desc>
 
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#061124"/>
-      <stop offset="0.55" stop-color="#081a36"/>
-      <stop offset="1" stop-color="#0d254c"/>
+      <stop offset="0" stop-color="#061124">
+        <animate attributeName="stop-color" values="#061124;#081a36;#061124" dur="22s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="0.55" stop-color="#081a36">
+        <animate attributeName="stop-color" values="#081a36;#0d254c;#081a36" dur="22s" begin="-7s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#0d254c">
+        <animate attributeName="stop-color" values="#0d254c;#061124;#0d254c" dur="22s" begin="-14s" repeatCount="indefinite"/>
+      </stop>
     </linearGradient>
 
-    <radialGradient id="glow" cx="0.5" cy="0.45" r="0.6">
-      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.20"/>
-      <stop offset="0.55" stop-color="#38bdf8" stop-opacity="0.05"/>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="0.55" stop-color="#38bdf8" stop-opacity="0.06"/>
       <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
     </radialGradient>
+
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#7dd3fc" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="title-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#dbeafe"/>
+      <stop offset="1" stop-color="#7dd3fc"/>
+    </linearGradient>
 
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
@@ -22,7 +40,7 @@
       <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
     </linearGradient>
 
-    <linearGradient id="fade-line" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="top-line" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
       <stop offset="0.5" stop-color="#38bdf8" stop-opacity="0.45"/>
       <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
@@ -42,21 +60,36 @@
       <rect width="1200" height="300" fill="url(#grid-fade)"/>
     </mask>
 
-    <filter id="title-glow" x="-20%" y="-60%" width="140%" height="220%">
-      <feDropShadow dx="0" dy="0" stdDeviation="10" flood-color="#38bdf8" flood-opacity="0.28"/>
+    <filter id="title-glow" x="-25%" y="-80%" width="150%" height="260%">
+      <feGaussianBlur stdDeviation="9"/>
     </filter>
   </defs>
 
-  <!-- Fundo -->
+  <!-- Fundo animado -->
   <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)" mask="url(#grid-mask)" opacity="0.5"/>
 
-  <!-- Grade tecnológica com desvanecimento nas bordas -->
-  <rect width="1200" height="300" fill="url(#grid)" mask="url(#grid-mask)" opacity="0.55"/>
+  <!-- Brilhos em movimento -->
+  <circle cx="180" cy="50" r="230" fill="url(#glow)">
+    <animate attributeName="cx" values="180;300;180" dur="18s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="50;110;50" dur="18s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1020" cy="250" r="250" fill="url(#glow)">
+    <animate attributeName="cx" values="1020;930;1020" dur="20s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="250;190;250" dur="20s" repeatCount="indefinite"/>
+  </circle>
 
-  <!-- Brilho suave central -->
-  <ellipse cx="600" cy="150" rx="430" ry="165" fill="url(#glow)"/>
+  <!-- Feixe de luz diagonal -->
+  <g transform="rotate(14 600 150)">
+    <rect x="-320" y="-200" width="150" height="700" fill="url(#beam)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;1800 0" dur="14s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="-320" y="-200" width="60" height="700" fill="url(#beam)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;1800 0" dur="14s" begin="-7s" repeatCount="indefinite"/>
+    </rect>
+  </g>
 
-  <!-- Linhas decorativas laterais -->
+  <!-- Linhas laterais -->
   <g stroke="#1e4a7a" stroke-width="1.5" fill="none" opacity="0.55">
     <path d="M0 232H120L150 202H236"/>
     <path d="M0 68H92L118 94H190"/>
@@ -64,22 +97,28 @@
     <path d="M1200 68H1108L1082 94H1010"/>
   </g>
 
-  <g fill="#38bdf8" opacity="0.6">
-    <circle cx="236" cy="202" r="3"/>
-    <circle cx="190" cy="94" r="3"/>
-    <circle cx="964" cy="202" r="3"/>
-    <circle cx="1010" cy="94" r="3"/>
+  <!-- Partículas percorrendo as linhas -->
+  <g fill="#38bdf8" opacity="0.75">
+    <circle r="3">
+      <animateMotion dur="11s" repeatCount="indefinite" path="M0 232H120L150 202H236"/>
+    </circle>
+    <circle r="2.5">
+      <animateMotion dur="13s" begin="-5s" repeatCount="indefinite" path="M1200 232H1080L1050 202H964"/>
+    </circle>
+    <circle r="2.5">
+      <animateMotion dur="15s" begin="-8s" repeatCount="indefinite" path="M0 68H92L118 94H190"/>
+    </circle>
   </g>
 
   <!-- Cantoneiras -->
   <g stroke="#38bdf8" stroke-width="2" fill="none" opacity="0.7">
+    <animate attributeName="opacity" values="0.45;0.85;0.45" dur="7s" repeatCount="indefinite"/>
     <path d="M40 78V40H78"/>
     <path d="M1122 40H1160V78"/>
     <path d="M40 222V260H78"/>
     <path d="M1122 260H1160V222"/>
   </g>
 
-  <!-- Pequenos marcadores nas cantoneiras -->
   <g fill="#7dd3fc" opacity="0.85">
     <circle cx="40" cy="40" r="2.5"/>
     <circle cx="1160" cy="40" r="2.5"/>
@@ -87,19 +126,22 @@
     <circle cx="1160" cy="260" r="2.5"/>
   </g>
 
-  <!-- Linha superior -->
-  <rect x="0" y="0" width="1200" height="2" fill="url(#fade-line)"/>
+  <rect x="0" y="0" width="1200" height="2" fill="url(#top-line)"/>
 
-  <!-- Texto central -->
-  <text x="600" y="150" text-anchor="middle"
-        font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif"
-        font-size="64" font-weight="700" letter-spacing="1.5" fill="#f0f9ff"
-        filter="url(#title-glow)">Rubens Castro</text>
+  <!-- Texto -->
+  <g font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="150" font-size="64" font-weight="700" letter-spacing="1.5" fill="#38bdf8" opacity="0.35" filter="url(#title-glow)">
+      Rubens Castro
+      <animate attributeName="opacity" values="0.25;0.5;0.25" dur="7s" repeatCount="indefinite"/>
+    </text>
 
-  <text x="600" y="194" text-anchor="middle"
-        font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif"
-        font-size="18" font-weight="500" letter-spacing="8" fill="#7dd3fc">Software  •  Dados  •  Cloud</text>
+    <text x="600" y="150" font-size="64" font-weight="700" letter-spacing="1.5" fill="url(#title-grad)">Rubens Castro</text>
 
-  <!-- Divisor de destaque -->
-  <rect x="520" y="214" width="160" height="2" rx="1" fill="url(#accent)"/>
+    <text x="600" y="194" font-size="18" font-weight="500" letter-spacing="8" fill="#9bd7f8">Software  •  Data  •  Cloud</text>
+
+    <rect x="520" y="214" width="160" height="2" rx="1" fill="url(#accent)">
+      <animate attributeName="width" values="160;240;160" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x" values="520;480;520" dur="8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
 </svg>
