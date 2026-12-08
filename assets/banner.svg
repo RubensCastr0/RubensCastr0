@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">Rubens Castro — Software, Dados e Cloud</title>
+  <desc id="banner-desc">Banner do perfil de Rubens Castro com fundo em gradiente azul-marinho e detalhes tecnológicos em azul ciano.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#061124"/>
+      <stop offset="0.55" stop-color="#081a36"/>
+      <stop offset="1" stop-color="#0d254c"/>
+    </linearGradient>
+
+    <radialGradient id="glow" cx="0.5" cy="0.45" r="0.6">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.20"/>
+      <stop offset="0.55" stop-color="#38bdf8" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="fade-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1b3a63" stroke-width="1"/>
+    </pattern>
+
+    <radialGradient id="grid-fade" cx="0.5" cy="0.5" r="0.72">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.62" stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#000000"/>
+    </radialGradient>
+
+    <mask id="grid-mask">
+      <rect width="1200" height="300" fill="url(#grid-fade)"/>
+    </mask>
+
+    <filter id="title-glow" x="-20%" y="-60%" width="140%" height="220%">
+      <feDropShadow dx="0" dy="0" stdDeviation="10" flood-color="#38bdf8" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <!-- Fundo -->
+  <rect width="1200" height="300" fill="url(#bg)"/>
+
+  <!-- Grade tecnológica com desvanecimento nas bordas -->
+  <rect width="1200" height="300" fill="url(#grid)" mask="url(#grid-mask)" opacity="0.55"/>
+
+  <!-- Brilho suave central -->
+  <ellipse cx="600" cy="150" rx="430" ry="165" fill="url(#glow)"/>
+
+  <!-- Linhas decorativas laterais -->
+  <g stroke="#1e4a7a" stroke-width="1.5" fill="none" opacity="0.55">
+    <path d="M0 232H120L150 202H236"/>
+    <path d="M0 68H92L118 94H190"/>
+    <path d="M1200 232H1080L1050 202H964"/>
+    <path d="M1200 68H1108L1082 94H1010"/>
+  </g>
+
+  <g fill="#38bdf8" opacity="0.6">
+    <circle cx="236" cy="202" r="3"/>
+    <circle cx="190" cy="94" r="3"/>
+    <circle cx="964" cy="202" r="3"/>
+    <circle cx="1010" cy="94" r="3"/>
+  </g>
+
+  <!-- Cantoneiras -->
+  <g stroke="#38bdf8" stroke-width="2" fill="none" opacity="0.7">
+    <path d="M40 78V40H78"/>
+    <path d="M1122 40H1160V78"/>
+    <path d="M40 222V260H78"/>
+    <path d="M1122 260H1160V222"/>
+  </g>
+
+  <!-- Pequenos marcadores nas cantoneiras -->
+  <g fill="#7dd3fc" opacity="0.85">
+    <circle cx="40" cy="40" r="2.5"/>
+    <circle cx="1160" cy="40" r="2.5"/>
+    <circle cx="40" cy="260" r="2.5"/>
+    <circle cx="1160" cy="260" r="2.5"/>
+  </g>
+
+  <!-- Linha superior -->
+  <rect x="0" y="0" width="1200" height="2" fill="url(#fade-line)"/>
+
+  <!-- Texto central -->
+  <text x="600" y="150" text-anchor="middle"
+        font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif"
+        font-size="64" font-weight="700" letter-spacing="1.5" fill="#f0f9ff"
+        filter="url(#title-glow)">Rubens Castro</text>
+
+  <text x="600" y="194" text-anchor="middle"
+        font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif"
+        font-size="18" font-weight="500" letter-spacing="8" fill="#7dd3fc">Software  •  Dados  •  Cloud</text>
+
+  <!-- Divisor de destaque -->
+  <rect x="520" y="214" width="160" height="2" rx="1" fill="url(#accent)"/>
+</svg>

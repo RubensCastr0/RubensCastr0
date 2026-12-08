@@ -4,8 +4,8 @@
 
 ```bash
 cd RubensCastr0
-git add README.md docs
-git commit -m "docs: adiciona README do perfil"
+git add README.md docs assets
+git commit -m "docs: atualiza README e banner do perfil"
 git push origin main
 ```
 
@@ -23,3 +23,9 @@ git push origin main
 ## 4. Atualizar o LinkedIn depois
 
 Quando o perfil estiver organizado, descomente o bloco de LinkedIn no `README.md`, preencha a URL e replique a mesma headline e o mesmo resumo usados aqui.
+
+## 5. Manutenção do README
+
+- O banner fica em `assets/banner.svg` e é referenciado no topo do README. Para editar textos ou cores, altere o próprio SVG.
+- Os badges de **PostgreSQL** e **Docker** estão marcados com `<!-- opcional: ... -->` no README: apague a linha inteira se ainda não fizerem parte do seu dia a dia.
+- Para trocar a descrição ou a stack de um projeto, edite a tabela HTML da seção "Áreas de foco e projetos".

@@ -7,7 +7,7 @@ Documento de apoio ao README do perfil. Use este arquivo para organizar o que es
 ### ryva-app
 
 - **O que resolve:** player de música privado, instalável no dispositivo e funcional offline.
-- **Stack:** JavaScript.
+- **Stack:** JavaScript, HTML5, CSS3.
 - **Status:** em desenvolvimento ativo, com código público.
 - **Próximos passos:** detalhar arquitetura e funcionalidades no README do repositório, adicionar capturas de tela e documentar o deploy.
 
