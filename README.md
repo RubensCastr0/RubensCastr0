@@ -23,7 +23,7 @@ IT Technician & Computer Science / Data Analysis student building end-to-end web
 | Layer | Technologies |
 | :--- | :--- |
 | **Backend & Core** | ![PHP](https://skillicons.dev/icons?i=php) ![Laravel](https://skillicons.dev/icons?i=laravel) ![Java](https://skillicons.dev/icons?i=java) ![Node.js](https://skillicons.dev/icons?i=nodejs) ![Python](https://skillicons.dev/icons?i=python) |
-| **Frontend & UI** | ![TypeScript](https://skillicons.dev/icons?i=ts) ![JavaScript](https://skillicons.dev/icons?i=js) ![React](https://skillicons.dev/icons?i=react) ![Tailwind](https://skillicons.dev/icons?i=tailwind) ![Bootstrap](https://skillicons.dev/icons?i=bootstrap) ![HTML](https://skillicons.dev/icons?i=html) ![CSS](https://skillicons.dev/icons?i=css) `Inertia.js` |
+| **Frontend & UI** | ![TypeScript](https://skillicons.dev/icons?i=ts) ![JavaScript](https://skillicons.dev/icons?i=js) ![React](https://skillicons.dev/icons?i=react) ![Tailwind](https://skillicons.dev/icons?i=tailwind) ![Bootstrap](https://skillicons.dev/icons?i=bootstrap) ![HTML](https://skillicons.dev/icons?i=html) ![CSS](https://skillicons.dev/icons?i=css) ![Inertia](https://skillicons.dev/icons?i=inertia) |
 | **Databases & BaaS** | ![MySQL](https://skillicons.dev/icons?i=mysql) ![PostgreSQL](https://skillicons.dev/icons?i=postgres) ![Supabase](https://skillicons.dev/icons?i=supabase) |
 | **Cloud, OS & DevOps** | ![AWS](https://skillicons.dev/icons?i=aws) ![Cloudflare](https://skillicons.dev/icons?i=cloudflare) ![Linux](https://skillicons.dev/icons?i=linux) ![Git](https://skillicons.dev/icons?i=git) ![GitHub](https://skillicons.dev/icons?i=github) ![Docker](https://skillicons.dev/icons?i=docker) |
 
@@ -33,10 +33,12 @@ IT Technician & Computer Science / Data Analysis student building end-to-end web
 
 | Project | Architecture & Focus | Stack |
 | :--- | :--- | :--- |
-| **`ryva-app`** | Offline-first installable music player focused on client-side caching, media state management, and responsive UI. *(Active Development)* | `JavaScript, PWA, HTML5, CSS3` |
-| **`Noctra-Team`** | Collaborative engineering workspace and multi-module web architecture under active development. *(Private / In Progress)* | `Laravel, React, TypeScript, MySQL` |
-| **Cloud & Data Pipelines** | Infrastructure automation, edge routing experiments, and relational data modeling projects. *(Ongoing)* | `AWS, Cloudflare, Python, SQL` |
+| **ryva-app** | Offline-first installable music player — client-side caching, media state management, responsive UI. *(Active Development)* | JavaScript, PWA, HTML5, CSS3 |
+| **Noctra-Team** | Collaborative engineering workspace & multi-module web architecture. *(Private / In Progress)* | Laravel, React, TypeScript, MySQL |
+| **Cloud & Data Pipelines** | Infrastructure automation, edge routing experiments, relational data modeling. *(Ongoing)* | AWS, Cloudflare, Python, SQL |
 
 ---
 
 Based in Brazil • Available for remote opportunities and technical collaborations — Rubens.castro.dev@gmail.com
+
+<!-- LinkedIn: https://www.linkedin.com/in/SEU-USUARIO/ -->

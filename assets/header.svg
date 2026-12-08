@@ -28,8 +28,7 @@
     </linearGradient>
   </defs>
 
-  <!-- Transparent background -->
-  <rect width="1200" height="160" fill="none"/>
+  <!-- 100% transparent background (no rect with fill) -->
 
   <!-- Subtle dot grid in top-left corner -->
   <rect x="0" y="0" width="400" height="160" fill="url(#dot-grid)" mask="url(#grid-mask)" opacity="0.7"/>
